@@ -4,8 +4,8 @@
 |----|----|----|----|
 |Precipitation|Anyway of hydrometeor that falls from the atmosphere and reaches the earth's surface.|mm|prec|
 |Temperature|Quantity referred to the notion of measurable heat.|°C|temp|
-|Minimum temperature|Minimum temperature that the air can has in a time space.|°C|temp_min|
-|Maximum temperature|Maximum temperature that the air can has in a time space.|°C|temp_max|
+|Minimum temperature|Minimum temperature that the air can has in a time space.|°C|tmin|
+|Maximum temperature|Maximum temperature that the air can has in a time space.|°C|tmax|
 |Solar radiation|Radiant energy emitted by the sun from a nuclear fusion reaction that creates electromagnetic energy.|W/m²|sol_rad|
 
 # Soil
