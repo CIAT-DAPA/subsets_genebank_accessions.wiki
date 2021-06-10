@@ -12,7 +12,7 @@
 |Rice|Tmax > | Tmin < | <tmean< |
 |Barley|Tmax > | Tmin < |<tmean< |
 |Sorghum|Tmax > 17.8| Tmin <39.1 |26.7<tmean<37.4|
-|Pearl Millet|Tmax > | Tmin < |<tmean< |
+|Pearl Millet|Tmax > 50| Tmin < 13.3|12.4<tmean<17.8 |
 |Cowpea|Tmax > | Tmin < |<tmean< |
 |Yam|Tmax > 40| Tmin < 20| 25<tmean<34 |
 |Soybean|Tmax > | Tmin < |<tmean< |
