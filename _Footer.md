@@ -3,15 +3,15 @@
 |Beans|Tmax > 25.6 | Tmin < 13.5 |17.5<tmean< 23.1  |
 |Forages|Tmax > | Tmin < |<tmean< |
 |Cassava|Tmax >45 | Tmin <15 |22<tmean< 32|
-|Banana|Tmax > | Tmin < |<tmean< |
+|Banana|Tmax > 35| Tmin < 15 |24<tmean<27 |
 |Wheat|Tmax > | Tmin < |<tmean< |
-|Maize|Tmax > | Tmin < |<tmean< |
+|Maize|Tmax >28 | Tmin <15 |28<tmean< 29|
 |Potato|Tmax >24 | Tmin < 4|12.4<tmean< 17.8|
-|Sweet potato|Tmax > | Tmin < |<tmean< |
+|Sweet potato|Tmax > 35| Tmin < 15.5|20<tmean<32 |
 |Andean crops|Tmax > | Tmin < |<tmean< |
 |Rice|Tmax > | Tmin < | <tmean< |
 |Barley|Tmax > | Tmin < |<tmean< |
-|Sorghum|Tmax > | Tmin < |<tmean< |
+|Sorghum|Tmax > 17.8| Tmin <39.1 |26.7<tmean<37.4|
 |Pearl Millet|Tmax > | Tmin < |<tmean< |
 |Cowpea|Tmax > | Tmin < |<tmean< |
 |Yam|Tmax > 40| Tmin < 20| 25<tmean<34 |
