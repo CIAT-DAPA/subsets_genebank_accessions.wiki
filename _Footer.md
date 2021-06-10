@@ -1,5 +1,5 @@
 |Crop|Heat_stress|Cold_stress|Optimum|
-|---|---|---|---|---|---|---|
+|---|---|---|---|
 |Beans|Processing |Processing |Processing |
 |Forages|---|---|----|
 |Cassava|Ready|Ready|Ready|
