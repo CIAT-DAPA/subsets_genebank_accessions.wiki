@@ -1,6 +1,6 @@
 |Crop|Heat_stress|Cold_stress|Optimum|
 |---|---|---|---|
-|Beans|Tmax > 25.6 | Tmin < 13.5 |<tmean< 23.1  |
+|Beans|Tmax > 25.6 | Tmin < 13.5 |17.5<tmean< 23.1  |
 |Forages|Tmax > | Tmin < |<tmean< |
 |Cassava|Tmax >45 | Tmin <15 |22<tmean< 32|
 |Banana|Tmax > | Tmin < |<tmean< |
