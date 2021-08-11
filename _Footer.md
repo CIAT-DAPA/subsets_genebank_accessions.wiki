@@ -9,7 +9,7 @@
 |Potato|Tmax >24 | Tmin < 4|12.4<tmean< 17.8|
 |Sweet potato|Tmax > 35| Tmin < 15.5|20<tmean<32 |
 |Andean crops|Tmax > | Tmin < |<tmean< |
-|Rice|Tmax > | Tmin < | <tmean< |
+|Rice|Tmax >35 | Tmin < 13 | 20 <tmean< 35 |
 |Barley|Tmax > | Tmin < |<tmean< |
 |Sorghum|Tmax > 17.8| Tmin <39.1 |26.7<tmean<37.4|
 |Pearl Millet|Tmax > 50| Tmin < 13.3|12.4<tmean<17.8 |
