@@ -4,7 +4,7 @@
 |Forages|Tmax > | Tmin < |<tmean< |
 |Cassava|Tmax >45 | Tmin <15 |22<tmean< 32|
 |Banana|Tmax > 35| Tmin < 15 |24<tmean<27 |
-|Wheat|Tmax > | Tmin < |<tmean< |
+|Wheat|Tmax >32 | Tmin < 10 |18<tmean< 25|
 |Maize|Tmax >28 | Tmin <15 |28<tmean< 29|
 |Potato|Tmax >24 | Tmin < 4|12.4<tmean< 17.8|
 |Sweet potato|Tmax > 35| Tmin < 15.5|20<tmean<32 |
