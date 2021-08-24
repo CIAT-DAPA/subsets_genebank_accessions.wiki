@@ -15,4 +15,4 @@
 |Pearl Millet|Tmax > 50| Tmin < 13.3|12.4<tmean<17.8 |
 |Cowpea|Tmax > 50| Tmin < 15 | 20<tmean<35 |
 |Yam|Tmax > 40| Tmin < 20| 25<tmean<34 |
-|Soybean|Tmax > | Tmin < |<tmean< |
+|Soybean|Tmax > 37| Tmin <14 |25<tmean<28 |
