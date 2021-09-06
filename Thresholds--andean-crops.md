@@ -1,6 +1,6 @@
 |Crop|Heat_stress|Cold_stress|Optimum|
 |---|---|---|---|
-|Achiras  |Tmax > | Tmin < |<tmean< |
+|Achiras  |Tmax >222 | Tmin < |<tmean< |
 |Arracacha|Tmax > | Tmin < |<tmean< |
 |Jicama   |Tmax > | Tmin <|<tmean< |
 |Mashua   |Tmax > | Tmin < |<tmean<|
